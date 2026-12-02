@@ -16,6 +16,18 @@
       "created_at": "2026-12-02T13:35:41.453Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "9b798f6b-9e5c-4331-82f7-ce255b417e63",
+      "role": "user",
+      "content": "Draft an Architecture Decision Record (ADR) for the decision visible in this code or context. Include:\n\n1. Title and short context (what forces the decision)\n2. Decision (what we decided)\n3. Consequences (trade-offs, what we gain and give up)\n4. Alternatives considered and why they were rejected\n\nUse a clear, scannable format. One ADR per decision.",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T13:46:37.429Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
