@@ -4,5 +4,18 @@
   "createdAt": "2026-12-02T13:35:20.959Z",
   "filename": "2c12a565-5d67-4512-8610-ad18bb6f018b.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "6c158541-cc9f-498b-826a-0351bec3c4d4",
+      "role": "user",
+      "content": "Create a to-do app",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T13:35:41.453Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
